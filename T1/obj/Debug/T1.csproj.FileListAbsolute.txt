@@ -1,0 +1,8 @@
+C:\Users\UCLAB522\source\repos\T1\T1\bin\Debug\T1.exe.config
+C:\Users\UCLAB522\source\repos\T1\T1\bin\Debug\T1.exe
+C:\Users\UCLAB522\source\repos\T1\T1\bin\Debug\T1.pdb
+C:\Users\UCLAB522\source\repos\T1\T1\obj\Debug\T1.csproj.AssemblyReference.cache
+C:\Users\UCLAB522\source\repos\T1\T1\obj\Debug\T1.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB522\source\repos\T1\T1\obj\Debug\T1.exe
+C:\Users\UCLAB522\source\repos\T1\T1\obj\Debug\T1.pdb
+C:\Users\UCLAB522\source\repos\T1\T1\obj\Debug\T1.exe.config
